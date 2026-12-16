@@ -1,8 +1,0 @@
-node_modules/
-dist/
-verification-*.png
-dev-server.*
-edge-profile/
-assets/*preview*.png
-.DS_Store
-Thumbs.db
